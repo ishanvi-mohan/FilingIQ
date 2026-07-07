@@ -5,7 +5,7 @@ Results Announcement — Year Ended 31 December 2025
 
 Group revenue increased 27% year-on-year to HK$4.82 billion, up from HK$3.80 billion in 2024, driven by higher transaction volumes across our merchant acquiring business in Hong Kong and the Greater Bay Area. Total payment volume processed on the platform reached HK$612 billion, an increase of 34% compared with the prior year.
 
-Net profit attributable to shareholders was HK$first 486 million, representing a net margin of 10.1%, compared with HK$402 million in 2024. The Board has recommended a final dividend of HK$0.18 per share.
+Net profit attributable to shareholders was HK$486 million, representing a net margin of 10.1%, compared with HK$402 million in 2024. The Board has recommended a final dividend of HK$0.18 per share.
 
 The number of active merchants on the platform grew to 218,000 as at 31 December 2025, up from 161,000 a year earlier. Monthly active users of our consumer wallet reached 3.4 million.
 

@@ -1,0 +1,28 @@
+Harbour Digital Payments Limited (HKEX: 0001.HK)
+Interim Results Announcement — Six Months Ended 30 June 2025
+
+FINANCIAL HIGHLIGHTS
+
+Group revenue for the first half of 2025 increased 31% year-on-year to HK$2.27 billion, compared with HK$1.73 billion in the same period of 2024. Total payment volume for the period reached HK$284 billion, an increase of 38% year-on-year.
+
+Net profit attributable to shareholders for the period was HK$218 million, representing a net margin of 9.6%, compared with HK$179 million in the first half of 2024. No interim dividend has been declared; the Board intends to declare a final dividend at year-end.
+
+Active merchants on the platform reached 196,000 as at 30 June 2025. Monthly active users of the consumer wallet grew to 2.9 million, up 41% year-on-year.
+
+MANAGEMENT DISCUSSION AND ANALYSIS
+
+The strong first-half performance was driven by accelerating adoption of our Greater Bay Area cross-border payment corridors, which processed HK$89 billion in transaction volume during the period. Take rates remained stable at 0.74% of transaction volume, consistent with the prior year period.
+
+Technology and infrastructure costs rose 23% to HK$310 million as we continued to scale our real-time settlement engine. Staff costs increased 18% to HK$520 million, reflecting headcount additions in compliance and product development.
+
+RISK FACTORS
+
+The Group notes increasing scrutiny from the Hong Kong Monetary Authority regarding minimum liquid capital requirements for stored-value facility licensees. A revision to these requirements could necessitate additional capital allocation and constrain near-term dividend capacity.
+
+Rising fraud rates across the industry, particularly in cross-border transactions, have increased our fraud-related losses by 12% year-on-year to HK$31 million for the period. We are accelerating investment in machine learning-based fraud detection systems to address this trend.
+
+Competition from Mainland China-backed digital payment operators entering the Hong Kong market poses an additional risk to our merchant market share, particularly in the retail and food and beverage segments.
+
+OUTLOOK
+
+Management maintains its full-year 2025 revenue growth guidance of 25% to 30% year-on-year. The second half is expected to benefit from the September 2025 launch of our instant cross-border settlement product for Greater Bay Area merchants. We continue to target a full-year net margin of between 10% and 10.5%. Capital expenditure for the full year is expected to be approximately HK$380 million, principally related to data centre expansion and network redundancy improvements.

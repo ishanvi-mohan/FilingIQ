@@ -35,10 +35,17 @@ export interface Grounded {
   verified: boolean;
 }
 
+/** Source citation — which chunk (doc + section + offset) the quote came from. */
+export interface SourceCitation {
+  docName: string;
+  section: string | null;
+  charOffset: number;
+}
+
 export interface AnalysisResult extends AnalysisRaw {
-  kpis: (Kpi & Grounded)[];
-  risks: (RiskFactor & Grounded)[];
-  guidance: (GuidanceItem & Grounded)[];
+  kpis: (Kpi & Grounded & { sourceChunkId?: string; source?: SourceCitation })[];
+  risks: (RiskFactor & Grounded & { sourceChunkId?: string; source?: SourceCitation })[];
+  guidance: (GuidanceItem & Grounded & { sourceChunkId?: string; source?: SourceCitation })[];
   grounding: {
     total: number;
     verified: number;
